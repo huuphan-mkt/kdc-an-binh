@@ -1,0 +1,122 @@
+[
+    {
+        "id": "A5-12",
+        "status": "open",
+        "title": "Lô A5-12",
+        "description": "Mặt tiền đường 30m - Tốt nhất để kinh doanh",
+        "area": 100,
+        "dimensions": "5x20",
+        "price": "Liên hệ",
+        "features": [
+            "Mặt tiền 30m"
+        ],
+        "image": "assets/img/plot-1.jpg"
+    },
+    {
+        "id": "B2-08",
+        "status": "sold",
+        "title": "Lô B2-08",
+        "description": "View Công viên trung tâm",
+        "area": 125,
+        "dimensions": "5x25",
+        "progress": "95%",
+        "features": [
+            "View công viên"
+        ],
+        "image": "assets/img/plot-2.jpg"
+    },
+    {
+        "id": "C1-05",
+        "status": "vip",
+        "title": "Lô C1-05",
+        "description": "Góc 2 mặt tiền - \"Hoa Hậu\" toàn khu",
+        "area": 142,
+        "dimensions": "7x20",
+        "price": "Liên hệ",
+        "features": [
+            "Góc 2 mặt tiền"
+        ],
+        "image": "assets/img/plot-3.jpg"
+    },
+    {
+        "id": "D3-18",
+        "status": "open",
+        "title": "Lô D3-18",
+        "description": "View hồ bơi nội khu",
+        "area": 100,
+        "dimensions": "5x20",
+        "price": "Liên hệ",
+        "features": [
+            "View hồ bơi"
+        ],
+        "image": "assets/img/plot-1.jpg"
+    },
+    {
+        "id": "E2-07",
+        "status": "open",
+        "title": "Lô E2-07",
+        "description": "Gần cổng chính, dễ kinh doanh",
+        "area": 130,
+        "dimensions": "5x26",
+        "price": "Liên hệ",
+        "features": [
+            "Gần cổng chính"
+        ],
+        "image": "assets/img/plot-2.jpg"
+    },
+    {
+        "id": "A1-01",
+        "status": "sold",
+        "title": "Lô A1-01",
+        "description": "Góc đầu dãy, vị trí đắc địa",
+        "area": 150,
+        "dimensions": "6x25",
+        "progress": "100%",
+        "features": [
+            "Góc đầu dãy"
+        ],
+        "image": "assets/img/plot-3.jpg"
+    },
+    {
+        "id": "C2-10",
+        "status": "vip",
+        "title": "Lô C2-10 (Shophouse)",
+        "description": "Nhà liên kế theo thiết kế mẫu - Đường số 22",
+        "area": 140,
+        "dimensions": "5x28",
+        "price": "Liên hệ",
+        "features": [
+            "Shophouse",
+            "Đường số 22"
+        ],
+        "image": "assets/img/plot-1.jpg"
+    },
+    {
+        "id": "F1-03",
+        "status": "open",
+        "title": "Lô F1-03",
+        "description": "Lộ giới 23.5m - View công viên ven sông",
+        "area": 130,
+        "dimensions": "5x26",
+        "price": "Liên hệ",
+        "features": [
+            "Lộ giới 23.5m",
+            "View sông"
+        ],
+        "image": "assets/img/plot-2.jpg"
+    },
+    {
+        "id": "G2-15",
+        "status": "open",
+        "title": "Lô G2-15",
+        "description": "Nền liên kế - Lộ giới 15m, yên tĩnh",
+        "area": 100,
+        "dimensions": "5x20",
+        "price": "Liên hệ",
+        "features": [
+            "Yên tĩnh",
+            "Lộ giới 15m"
+        ],
+        "image": "assets/img/plot-3.jpg"
+    }
+]

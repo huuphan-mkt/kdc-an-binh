@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KDC An Bình - Di sản xanh giữa lòng Tây Đô | Đất nền Cần Thơ</title>
+    <meta name="description"
+        content="Khu Dân Cư An Bình (Hồng Phát), Quận Ninh Kiều, Cần Thơ. Vị trí đắc địa ngay Nguyễn Văn Cừ nối dài. Đất nền sổ đỏ, hạ tầng hoàn thiện, giá đầu tư F0.">
+    <meta name="keywords"
+        content="KDC An Bình, Hồng Phát Cần Thơ, đất nền Ninh Kiều, nhà đất Cần Thơ, bất động sản Tây Đô">
+    <meta property="og:title" content="KDC An Bình - Di sản xanh giữa lòng Tây Đô">
+    <meta property="og:description"
+        content="Cơ hội đầu tư đất nền trung tâm Cần Thơ. Sổ đỏ trao tay, hạ tầng chuẩn Eco-Luxury.">
+    <meta property="og:image" content="assets/img/hero-bg.jpg">
+    <meta property="og:url" content="https://kdcanbinh.vn">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS (CDN for rapid dev) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'eco-green': '#004d40',
+                        'champagne-gold': '#c5a059',
+                        'off-white': '#f8f9fa',
+                        'dark-charcoal': '#1a1a1a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <!-- End Analytics -->
+
+    <!-- SEO Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "KDC An Bình - Khu Đô Thị Phong Cách Eco-Luxury",
+      "description": "Dự án đất nền KDC An Bình, Cần Thơ. Quy mô 17.8ha, pháp lý sổ hồng riêng, giá chỉ từ 39tr/m2.",
+      "url": "https://kdcanbinh.vn",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+      "datePosted": "2026-02-04",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "39000000",
+        "highPrice": "42000000",
+        "priceCurrency": "VND",
+        "offerCount": "773"
+      }
+    }
+    </script>
+</head>
+
+<body class="bg-off-white text-dark-charcoal font-sans antialiased selection:bg-eco-green selection:text-white">
+    <!-- Header -->
+    <header id="main-header" class="fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 md:px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="font-serif text-2xl font-bold text-white tracking-wide">
+                KDC AN BÌNH
+            </a>
+
+            <!-- Navigation (Desktop) -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="index.html"
+                    class="nav-link text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Tổng
+                    quan</a>
+                <a href="vi-tri.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Vị
+                    trí</a>
+                <a href="tiem-nang.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Tiềm
+                    năng</a>
+                <a href="gio-hang.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Giỏ
+                    hàng</a>
+                <a href="lien-he.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Liên
+                    hệ</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <a href="lien-he.html"
+                class="hidden md:block bg-champagne-gold hover:bg-yellow-600 text-white px-6 py-2 rounded-sm font-medium transition-colors duration-300 shadow-lg text-sm uppercase tracking-wide">
+                Nhận Bảng Giá
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Header Background -->
+        <div class="absolute inset-0 bg-eco-green/80 backdrop-blur-md -z-10" id="header-bg"></div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-eco-green/95 backdrop-blur-md">
+            <nav class="flex flex-col p-4 space-y-4">
+                <a href="index.html"
+                    class="nav-link text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Tổng
+                    quan</a>
+                <a href="vi-tri.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Vị
+                    trí</a>
+                <a href="tiem-nang.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Tiềm
+                    năng</a>
+                <a href="gio-hang.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Giỏ
+                    hàng</a>
+                <a href="lien-he.html"
+                    class="nav-link text-white hover:text-champagne-gold transition-colors text-sm uppercase tracking-wider font-medium">Liên
+                    hệ</a>
+                <a href="lien-he.html"
+                    class="bg-champagne-gold text-white px-6 py-2 rounded-sm font-medium text-center uppercase tracking-wide">Nhận
+                    Bảng Giá</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70 z-10"></div>
+            <img src="assets/img/hero-bg.jpg" alt="KDC An Binh Landscape" class="w-full h-full object-cover">
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-20 text-center px-4 max-w-4xl mx-auto">
+            <span
+                class="inline-block border border-champagne-gold text-champagne-gold px-4 py-1 mb-6 text-sm uppercase tracking-[0.2em] bg-black/30 backdrop-blur-sm rounded-sm">
+                Sổ đỏ trao tay - An tâm tuyệt đối
+            </span>
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                Di Sản Xanh Giữa Lòng <br><span class="text-champagne-gold italic">Tây Đô</span>
+            </h1>
+            <p class="text-gray-200 text-lg md:text-xl mb-10 font-light max-w-2xl mx-auto">
+                Tâm điểm dòng chảy thịnh vượng tại trục Nguyễn Văn Cừ nối dài. <br class="hidden md:block">
+                Cơ hội đầu tư tích sản bền vững cho thế hệ tương lai.
+            </p>
+
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="gio-hang.html"
+                    class="group bg-white text-eco-green px-8 py-3 rounded-sm font-semibold transition-all hover:bg-champagne-gold hover:text-white flex items-center justify-center gap-2">
+                    Xem Bảng Hàng
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-5 h-5 group-hover:translate-x-1 transition-transform">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+                    </svg>
+                </a>
+                <a href="tiem-nang.html"
+                    class="border border-white text-white px-8 py-3 rounded-sm font-medium hover:bg-white/10 transition-colors">
+                    Phân tích lợi nhuận
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce z-20">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white"
+                class="w-6 h-6 opacity-70">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Overview Stats Section -->
+    <section class="py-16 bg-eco-green text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <!-- Stat 1 -->
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-champagne-gold mb-2">17.8</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-300">Hecta Quy Mô</div>
+                </div>
+                <!-- Stat 2 -->
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-champagne-gold mb-2">773</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-300">Nền Đất</div>
+                </div>
+                <!-- Stat 3 -->
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-champagne-gold mb-2">100-140</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-300">m² / Nền</div>
+                </div>
+                <!-- Stat 4 -->
+                <div>
+                    <div class="text-4xl md:text-5xl font-bold text-champagne-gold mb-2">39-42</div>
+                    <div class="text-sm uppercase tracking-wider text-gray-300">Triệu/m²</div>
+                </div>
+            </div>
+
+            <!-- Sub Info -->
+            <div class="mt-10 text-center">
+                <div class="inline-flex flex-wrap justify-center gap-4 text-sm">
+                    <span class="bg-white/10 px-4 py-2 rounded-sm">📍 Phường An Bình, Quận Ninh Kiều</span>
+                    <span class="bg-white/10 px-4 py-2 rounded-sm">📜 Sổ hồng riêng từng nền</span>
+                    <span class="bg-white/10 px-4 py-2 rounded-sm">✅ Công chứng sang tên ngay</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section (Pháp lý) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-eco-green mb-4">Minh Bạch Là Tôn Chỉ</h2>
+                <div class="w-20 h-1 bg-champagne-gold mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Chúng tôi hiểu rằng với nhà đầu tư, sự an toàn là tài sản quý giá nhất.
+                    Tại KDC An Bình, mọi pháp lý đều đã hoàn thiện.
+                </p>
+            </div>
+
+            <!-- Documents Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Item 1 -->
+                <div
+                    class="group relative overflow-hidden rounded-lg shadow-lg border border-gray-100 hover:shadow-xl transition-shadow cursor-pointer">
+                    <div class="aspect-[3/4] bg-gray-200 relative">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-eco-green/5 text-eco-green font-serif text-xl">
+                            Sổ Hồng Mẫu
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-sm p-4 border-t border-gray-100">
+                        <h3 class="font-bold text-eco-green">Sổ Hồng Riêng Từng Nền</h3>
+                        <p class="text-sm text-gray-500">Công chứng sang tên ngay</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div
+                    class="group relative overflow-hidden rounded-lg shadow-lg border border-gray-100 hover:shadow-xl transition-shadow cursor-pointer">
+                    <div class="aspect-[3/4] bg-gray-200 relative">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-eco-green/5 text-eco-green font-serif text-xl">
+                            Quyết định 1348
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-sm p-4 border-t border-gray-100">
+                        <h3 class="font-bold text-eco-green">QĐ Chấp Thuận Đầu Tư</h3>
+                        <p class="text-sm text-gray-500">Pháp lý dự án hoàn chỉnh</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div
+                    class="group relative overflow-hidden rounded-lg shadow-lg border border-gray-100 hover:shadow-xl transition-shadow cursor-pointer">
+                    <div class="aspect-[3/4] bg-gray-200 relative">
+                        <div
+                            class="absolute inset-0 flex items-center justify-center bg-eco-green/5 text-eco-green font-serif text-xl">
+                            Quy Hoạch 1/500
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-sm p-4 border-t border-gray-100">
+                        <h3 class="font-bold text-eco-green">Phê Duyệt 1/500</h3>
+                        <p class="text-sm text-gray-500">Quy hoạch đồng bộ, bài bản</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section (Hệ Sinh Thái) -->
+    <section class="py-20 relative overflow-hidden">
+        <!-- Background Image Parallax -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2653&auto=format&fit=crop"
+                class="w-full h-full object-cover opacity-20">
+            <div class="absolute inset-0 bg-gradient-to-t from-white via-white/80 to-transparent"></div>
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-champagne-gold font-bold uppercase tracking-widest text-sm mb-2 block">Di Sản Cho Thế
+                    Hệ Sau</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-eco-green">Sống Xanh Giữa Miền Sông Nước</h2>
+                <div class="w-16 h-1 bg-champagne-gold mx-auto mt-4 mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    KDC An Bình không chỉ là đất nền, đó là không gian sống sinh thái được quy hoạch bài bản.
+                    Nơi cha mẹ an hưởng tuổi già, con cái lớn lên trong môi trường văn minh.
+                </p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div
+                    class="bg-white/80 backdrop-blur-sm p-8 border border-white shadow-lg rounded-lg text-center group hover:-translate-y-2 transition-transform duration-300">
+                    <div
+                        class="w-16 h-16 bg-eco-green/10 rounded-full flex items-center justify-center mx-auto mb-6 text-eco-green group-hover:bg-eco-green group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg text-eco-green mb-2">Công Viên Ven Sông</h3>
+                    <p class="text-sm text-gray-500">Lá phổi xanh 2.000m² điều hòa không khí, mang lại vượng khí cho gia
+                        chủ.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div
+                    class="bg-white/80 backdrop-blur-sm p-8 border border-white shadow-lg rounded-lg text-center group hover:-translate-y-2 transition-transform duration-300">
+                    <div
+                        class="w-16 h-16 bg-eco-green/10 rounded-full flex items-center justify-center mx-auto mb-6 text-eco-green group-hover:bg-eco-green group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.499 5.258c-.996.247-1.966.533-2.907.854M4.26 10.147A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg text-eco-green mb-2">Trường Học Quốc Tế</h3>
+                    <p class="text-sm text-gray-500">Hệ thống giáo dục liên cấp ngay nội khu, chuẩn bị hành trang cho
+                        thế hệ tương lai.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div
+                    class="bg-white/80 backdrop-blur-sm p-8 border border-white shadow-lg rounded-lg text-center group hover:-translate-y-2 transition-transform duration-300">
+                    <div
+                        class="w-16 h-16 bg-eco-green/10 rounded-full flex items-center justify-center mx-auto mb-6 text-eco-green group-hover:bg-eco-green group-hover:text-white transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-8 h-8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-lg text-eco-green mb-2">Shophouse Thương Mại</h3>
+                    <p class="text-sm text-gray-500">Tuyến phố thương mại sầm uất, nơi dòng tiền không bao giờ ngủ.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-eco-green text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4">Sẵn Sàng Khám Phá Cơ Hội?</h2>
+            <p class="text-gray-300 mb-8 max-w-xl mx-auto">Liên hệ ngay để nhận bảng giá chi tiết và chính sách ưu đãi
+                dành riêng cho nhà đầu tư.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="gio-hang.html"
+                    class="bg-white text-eco-green px-8 py-3 rounded-sm font-semibold hover:bg-champagne-gold hover:text-white transition-colors">
+                    Xem Giỏ Hàng
+                </a>
+                <a href="lien-he.html"
+                    class="border border-white text-white px-8 py-3 rounded-sm font-medium hover:bg-white/10 transition-colors">
+                    Liên Hệ Tư Vấn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (injected by JS) -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>

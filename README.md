@@ -1,0 +1,1 @@
+# KDC AN BINH\n\nWEBSITE DẠNG LANDINGPAGE BÁN KHU DÂN CƯ AN BÌNH CẦN THƠ\n\n## Status: 🚧 Planning\n\nDự án đang trong giai đoạn lên ý tưởng.\n\n## Next Steps\n\n1. Gõ /brainstorm để explore ý tưởng\n2. Hoặc /plan nếu đã rõ muốn làm gì\n

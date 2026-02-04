@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "schema_version": "1.1.0",
+    "awf_version": "4.0.2",
+    "last_updated": "2026-02-04T21:07:00+07:00"
+  },
+  "project": {
+    "name": "KDC AN BINH",
+    "description": "Website Landing Page Bất Động Sản - Khu Dân Cư An Bình (KDC Hồng Phát), Ninh Kiều, Cần Thơ",
+    "created_at": "2026-02-03T15:43:00",
+    "status": "Development Complete",
+    "key_info": {
+      "location": "Trục Nguyễn Văn Cừ, Phường An Bình, Quận Ninh Kiều, TP. Cần Thơ",
+      "scale": "17.8 ha - 773 nền",
+      "product_type": "Đất nền sổ đỏ (5x20, 5x26)",
+      "price_range": "39 - 42 triệu/m²",
+      "legal": "Sổ hồng riêng, sở hữu lâu dài, công chứng ngay"
+    }
+  },
+  "tech_stack": {
+    "frontend": {
+      "framework": "HTML5 + Tailwind CSS (CDN)",
+      "description": "Static Multi-Page Application with Tailwind CSS CDN for rapid styling"
+    },
+    "backend": {
+      "framework": "None (Static)",
+      "description": "Static site, data loaded from JSON file. Ready for Google Sheets CMS integration."
+    },
+    "javascript": {
+      "framework": "Vanilla JS",
+      "features": [
+        "Dynamic inventory loading from JSON",
+        "Client-side filtering",
+        "Hero slider with cross-fade animation",
+        "Mobile menu toggle",
+        "Smooth scroll navigation"
+      ]
+    }
+  },
+  "architecture": {
+    "type": "Static Multi-Page Application (MPA)",
+    "pages": [
+      {
+        "file": "index.html",
+        "purpose": "Trang chủ - Hero + Trust Section"
+      },
+      {
+        "file": "vi-tri.html",
+        "purpose": "Vị trí - Bản đồ + Kết nối giao thông"
+      },
+      {
+        "file": "tiem-nang.html",
+        "purpose": "Tiềm năng - Phân tích đầu tư + Cao tốc"
+      },
+      {
+        "file": "gio-hang.html",
+        "purpose": "Giỏ hàng - Inventory Grid + Filter"
+      },
+      {
+        "file": "lien-he.html",
+        "purpose": "Liên hệ - Form + Hotline"
+      }
+    ],
+    "shared_components": {
+      "header": "Embedded statically in each page (inline HTML)",
+      "footer": "Embedded statically in each page (inline HTML)"
+    }
+  },
+  "data_sources": {
+    "inventory": {
+      "file": "data/inventory.json",
+      "fields": [
+        "id",
+        "code",
+        "status",
+        "type",
+        "width",
+        "height",
+        "area",
+        "price",
+        "position",
+        "features",
+        "image"
+      ],
+      "cms_ready": "Yes - fetchInventory supports CSV from Google Sheets"
+    }
+  },
+  "features": [
+    {
+      "name": "Multi-Page Navigation",
+      "status": "Complete",
+      "description": "5-page MPA with responsive nav and mobile hamburger menu"
+    },
+    {
+      "name": "Dynamic Inventory Grid",
+      "status": "Complete",
+      "description": "Loads from JSON, filterable by status (all/available/sold), with real images"
+    },
+    {
+      "name": "Hero Slider",
+      "status": "Complete",
+      "description": "Floating frame slider with cross-fade animation, context-specific images per page"
+    },
+    {
+      "name": "SEO Optimization",
+      "status": "Complete",
+      "description": "Meta tags, OpenGraph, Schema.org JSON-LD (RealEstateListing, Place, Product)"
+    },
+    {
+      "name": "Analytics Ready",
+      "status": "Placeholder",
+      "description": "GA4 and Facebook Pixel placeholders added to all pages"
+    },
+    {
+      "name": "CMS Integration",
+      "status": "Ready",
+      "description": "CONFIG.INVENTORY_SOURCE can switch from JSON to Google Sheets CSV"
+    }
+  ],
+  "key_files": {
+    "javascript": "js/app.js",
+    "inventory_data": "data/inventory.json",
+    "images": "assets/img/",
+    "design_doc": "docs/DESIGN.md"
+  },
+  "decisions": [
+    {
+      "title": "Static HTML over Framework",
+      "status": "Approved",
+      "reason": "Faster development, easier hosting, client can edit directly"
+    },
+    {
+      "title": "Tailwind CSS CDN",
+      "status": "Approved",
+      "reason": "Rapid prototyping without build step"
+    },
+    {
+      "title": "Inline Header/Footer",
+      "status": "Approved",
+      "reason": "Avoid CORS issues when opening files locally (no server)"
+    },
+    {
+      "title": "JSON over CSV for Inventory",
+      "status": "Approved (with CSV fallback)",
+      "reason": "Easier to maintain, but code supports both for future CMS"
+    },
+    {
+      "title": "Floating Slider Design",
+      "status": "Approved",
+      "reason": "User preference - rounded frame on green background vs full-bleed"
+    }
+  ],
+  "knowledge_items": {
+    "patterns": [
+      "Hero slider using absolute positioned divs with opacity transitions",
+      "Z-index layering: Background (0) < Slider (1) < Overlay (10) < Content (20)",
+      "Mobile-first responsive design with Tailwind breakpoints (md:, lg:)"
+    ],
+    "gotchas": [
+      "Slider images not showing: z-index must be > 0 but < overlay (10)",
+      "Local file opening: Cannot use fetch() for components due to CORS - use inline HTML",
+      "Tailwind arbitrary values: Use h-[280px] syntax for custom heights"
+    ],
+    "conventions": [
+      "Vietnamese file names for documentation",
+      "Slider images named: slider-{page}-{number}.jpg",
+      "Data attributes use single quotes for JSON arrays: data-images='[...]'"
+    ]
+  },
+  "resources": {
+    "status": "Complete",
+    "image_assets": [
+      "hero-bg.jpg",
+      "location-map.jpg",
+      "plot-1.jpg",
+      "plot-2.jpg",
+      "plot-3.jpg",
+      "slider-vitri-1.jpg",
+      "slider-vitri-2.jpg",
+      "slider-vitri-3.jpg",
+      "slider-tiemnang-1.jpg",
+      "slider-tiemnang-2.jpg",
+      "slider-tiemnang-3.jpg",
+      "slider-giohang-1.jpg",
+      "slider-giohang-2.jpg",
+      "slider-giohang-3.jpg"
+    ]
+  }
+}
